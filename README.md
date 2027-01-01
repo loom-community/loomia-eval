@@ -1,5 +1,7 @@
 # loomia-eval
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 `loomia-eval` is a small, local-only evaluation framework for the teaching
 lifecycle `loomia → loomia-train → loomia-infer → loomia-eval`. It fixes the
 exact task-file bytes with SHA-256, runs explicitly declared scorer operations
